@@ -3,6 +3,7 @@
 > **Related standards**
 >
 > - ISO/IEC 22989:2022
+> - ISO/IEC 38507
 
 ## 1 Scope
 
@@ -46,3 +47,42 @@
 - The organization ***shall*** estabilish, implement, maintain, improve, document AIMS
 
 ## Leadership
+
+### 5.1 Leadership and commitment
+
+- Top management ***shall*** demonstrate leadership and commitment
+
+### 5.2 AI policy
+
+- An AI policy ***shall*** be estabilished
+- It ***shall*** be available as documented information
+- It ***shall*** refer as relevant to other policies
+- It ***shall*** be communicated
+- It ***shall*** be available to interested parties
+
+> Annex A, A.2. </br>
+> Annex B, B.2.
+
+### 5.3 Roles, responsibilities and authorities
+
+- Responsibilities and authorities ***shall*** be assigned and communicated
+- Top management ***shall*** assign the responsibility and authority
+
+> Annex A, A.3.2. </br>
+> Annex B, B.3.2.
+
+## 6 Planning
+
+### 6.1 Actions to address risks and opportunities
+
+#### 6.1.1 General
+
+- Issues from ([4.1](#41-understanding-the-organization-and-its-context)), requirements from ([4.2](#42-understanding-the-needs-and-expectations-of-interested-parties)) ***shall*** be considered
+- An AI risk criteria ***shall*** be estabilished and maintained
+- Risks and opportunities ***shall*** be determined
+- Actions and how-to-s ***shall*** be planned related to addressing risks and opportunities
+- Documented information on those actions ***shall*** be retained
+
+#### 6.1.2 AI risk assessment
+
+- An AI risk management process ***shall*** be defined and estabilished
