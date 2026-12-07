@@ -7,7 +7,7 @@
 
 ## 1 Scope
 
-- Estabilishing
+- Establishing
 - Implementing
 - Maintaining
 - Improving
@@ -37,16 +37,16 @@
 
 ### 4.3 Determining the scope of the AI management system
 
-- *Boundaries and applicability **shall*** determined
+- Boundaries and applicability ***shall*** be determined
 - Issues from ([4.1](#41-understanding-the-organization-and-its-context)), requirements from ([4.2](#42-understanding-the-needs-and-expectations-of-interested-parties)) ***shall*** be considered
 - The scope ***shall*** be available as documented information
 - The scope ***shall*** determine the organization's activities with respect to the standard
 
 ### 4.4 AI management system
 
-- The organization ***shall*** estabilish, implement, maintain, improve, document AIMS
+- The organization ***shall*** establish, implement, maintain, improve, document AIMS
 
-## Leadership
+## 5 Leadership
 
 ### 5.1 Leadership and commitment
 
@@ -54,7 +54,7 @@
 
 ### 5.2 AI policy
 
-- An AI policy ***shall*** be estabilished
+- An AI policy ***shall*** be established
 - It ***shall*** be available as documented information
 - It ***shall*** refer as relevant to other policies
 - It ***shall*** be communicated
@@ -78,21 +78,21 @@
 #### 6.1.1 General
 
 - Issues from ([4.1](#41-understanding-the-organization-and-its-context)), requirements from ([4.2](#42-understanding-the-needs-and-expectations-of-interested-parties)) ***shall*** be considered
-- An AI risk criteria ***shall*** be estabilished and maintained
+- An AI risk criteria ***shall*** be established and maintained
 - Risks and opportunities ***shall*** be determined
-- Actions and how-to-s ***shall*** be planned related to addressing risks and opportunities
+- Actions and implementation steps ***shall*** be planned related to addressing risks and opportunities
 - Documented information on those actions ***shall*** be retained
 
 #### 6.1.2 AI risk assessment
 
-- An AI risk management process ***shall*** be defined and estabilished
+- An AI risk management process ***shall*** be defined and established
 - Documented information ***shall*** be retained about it
 
 #### 6.1.3 AI risk treatment
 
 - An AI risk treatment process ***shall*** be defined
 - The organization ***shall*** obtain approval from the management for plans and residual risk acceptance
-- The necessary controls ***shall*** be aligned to the objectives ([6.2](#62-ai-objectives-and-planning-to-achieve-them)), available as documented information, communicated and availabe for interested parties
+- The necessary controls ***shall*** be aligned to the objectives ([6.2](#62-ai-objectives-and-planning-to-achieve-them)), available as documented information, communicated and made available for interested parties
 - Documented information ***shall*** be retained about it
 
 > Annex A </br>
@@ -110,7 +110,7 @@
 
 ### 6.2 AI objectives and planning to achieve them
 
-- AI objectives ***shall*** be estabilished
+- AI objectives ***shall*** be established
 - They ***shall*** be consistent with the AI policy ([5.2](#52-ai-policy)), measurable, taking requirements into account, monitored, updated, be available as documented information
 - For achieving the objectives, the followings ***shall*** be determined: what will be done, resources, responsible people, completion time, result evaluation how-to
 
@@ -118,6 +118,6 @@
 > Annex A, A.6.1., A.9.3. </br>
 > Annex B, B.6.1., B.9.3.
 
-### Planning of changes
+### 6.3 Planning of changes
 
 - The changes ***shall*** be carried out in a planned manner.
