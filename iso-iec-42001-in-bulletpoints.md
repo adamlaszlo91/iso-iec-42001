@@ -114,6 +114,10 @@
 - They ***shall*** be consistent with the AI policy ([5.2](#52-ai-policy)), measurable, taking requirements into account, monitored, updated, be available as documented information
 - For achieving the objectives, the followings ***shall*** be determined: what will be done, resources, responsible people, completion time, result evaluation how-to
 
+> Annex C </br>
+> Annex A, A.6.1., A.9.3. </br>
+> Annex B, B.6.1., B.9.3.
+
 ### Planning of changes
 
 - The changes ***shall*** be carried out in a planned manner.
