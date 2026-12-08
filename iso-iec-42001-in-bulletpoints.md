@@ -85,7 +85,7 @@
 
 #### 6.1.2 AI risk assessment
 
-- An AI risk management process ***shall*** be defined and established
+- An AI risk assessment process ***shall*** be defined and established
 - Documented information ***shall*** be retained about it
 
 #### 6.1.3 AI risk treatment
@@ -146,17 +146,17 @@
 
 - External and internal communications ***shall*** be determined
 
-## 7.5 Documented information
+### 7.5 Documented information
 
-### 7.5.1 General
+#### 7.5.1 General
 
 - The AIMS ***shall*** include documented information required by the standard and other documented information determined by the organization as necessary
 
-### 7.5.2 Creating and updating documented information
+#### 7.5.2 Creating and updating documented information
 
 - Appropriate identification, format, media, review and approval ***shall*** be ensured
 
-### 7.5.3 Control of documented information
+#### 7.5.3 Control of documented information
 
 - Documented information ***shall*** be controlled
 - Distribution, access, retrieval, use, storage, preservation, change control, retention and disposition ***shall*** be addressed
